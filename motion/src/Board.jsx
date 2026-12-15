@@ -114,7 +114,7 @@ const Desktop = () => {
       <Tile x={X(6)} y={Y(0)} w={Wd(6)} h={Hd(5)} fill={T.surface2}>
         <Text x={X(6) + 26} y={Y(0) + 46} size={22} weight={800}>{`${nWeeks}주 동안 하루하루 쌓인 커밋`}</Text>
         <Text x={X(6) + 26} y={Y(0) + 76} size={17} weight={500} fill={T.muted}>하루 한 칸, 높을수록 커밋이 많은 날</Text>
-        <Skyline cx={X(6) + Wd(6) / 2} bottom={Y(0) + Hd(5) - 28} s={26} zmax={160} />
+        <Skyline cx={X(6) + Wd(6) / 2} bottom={Y(0) + Hd(5) - 28} s={Math.min(26, (Wd(6) - 48) / ((nWeeks + 7) * 0.866))} zmax={160} />
       </Tile>
       <Tile x={X(0)} y={Y(4)} w={Wd(3)} h={Hd(1)}>
         <Count x={X(0) + 24} y={Y(4) + 56} size={40} weight={900} value={company.commits} />
@@ -146,8 +146,8 @@ const Desktop = () => {
       </Tile>
       <Tile x={X(3)} y={Y(7)} w={Wd(4)} h={Hd(2)}>
         <Text x={X(3) + 24} y={Y(7) + 50} size={22} weight={800}>공통 코어</Text>
-        <Text x={X(3) + 24} y={Y(7) + 112} size={36} weight={900}>0.1.0 → 0.1.221</Text>
-        <Text x={X(3) + 24} y={Y(7) + 148} size={17} fill={T.muted}>8주, DB 이관 332개, 8개 패키지</Text>
+        <Text x={X(3) + 24} y={Y(7) + 112} size={36} weight={900}>250번 배포</Text>
+        <Text x={X(3) + 24} y={Y(7) + 148} size={17} fill={T.muted}>11주, 8개 패키지, 서비스 7종이 코어 위</Text>
       </Tile>
       <Tile x={X(7)} y={Y(7)} w={Wd(5)} h={Hd(2)} fill={T.accent}>
         <Text x={X(7) + 30} y={Y(7) + 64} size={32} weight={900} fill={T.accentInk}>채용과 협업 문의</Text>
@@ -176,7 +176,7 @@ const Mobile = () => {
       <Tile x={m} y={ySky} w={w} h={440} fill={T.surface2}>
         <Text x={m + 28} y={ySky + 52} size={28} weight={800}>{`${nWeeks}주 동안 쌓인 커밋`}</Text>
         <Text x={m + 28} y={ySky + 88} size={21} weight={500} fill={T.muted}>하루 한 칸, 높을수록 많은 날</Text>
-        <Skyline cx={W / 2} bottom={ySky + 440 - 24} s={23} zmax={150} label={21} />
+        <Skyline cx={W / 2} bottom={ySky + 440 - 24} s={Math.min(23, (w - 40) / ((nWeeks + 7) * 0.866))} zmax={150} label={21} />
       </Tile>
       <Tile x={m} y={yNum} w={half} h={132}>
         <Count x={m + 24} y={yNum + 70} size={48} weight={900} value={company.commits} />
@@ -207,8 +207,8 @@ const Mobile = () => {
       </Tile>
       <Tile x={m + half + g} y={yCard} w={half} h={200}>
         <Text x={m + half + g + 24} y={yCard + 52} size={24} weight={800}>공통 코어</Text>
-        <Text x={m + half + g + 24} y={yCard + 112} size={32} weight={900}>0.1.221</Text>
-        <Text x={m + half + g + 24} y={yCard + 152} size={20} fill={T.muted}>8주, 8개 패키지</Text>
+        <Text x={m + half + g + 24} y={yCard + 112} size={32} weight={900}>250번 배포</Text>
+        <Text x={m + half + g + 24} y={yCard + 152} size={20} fill={T.muted}>11주, 8개 패키지</Text>
       </Tile>
       <Tile x={m} y={yCta} w={w} h={170} fill={T.accent}>
         <Text x={m + 30} y={yCta + 70} size={36} weight={900} fill={T.accentInk}>채용과 협업 문의</Text>

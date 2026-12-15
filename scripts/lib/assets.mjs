@@ -52,7 +52,8 @@ export async function mold(t, profile) {
     // 바 색이 밝으면(다크 테마) 짙은 글자, 어두우면(라이트 테마) 흰 글자
     const barInk = isLight(t.heat[3]) ? "#161C1A" : "#FFFFFF";
     parts.push(c.text(cx, sy + 40, name, { size: 21, weight: 800, fill: barInk, anchor: "middle" }));
-    parts.push(c.text(cx, sy + sh - 22, m.serviceSub, { size: 15, weight: 700, fill: barInk, anchor: "middle" }));
+    // 바가 좁으면(서비스 7종 이상) 아랫줄 글자를 줄여 바 밖으로 넘치지 않게 한다
+    parts.push(c.text(cx, sy + sh - 22, m.serviceSub, { size: Math.min(15, Math.floor((sw - 16) / textWidth(m.serviceSub, 1))), weight: 700, fill: barInk, anchor: "middle" }));
   });
 
   // 아직 코어로 옮기는 중인 서비스: 틀과 잇지 않고 옅은 바로 아래 줄에 둔다
@@ -66,7 +67,7 @@ export async function mold(t, profile) {
       const x = mx + i * (lw + sgap);
       parts.push(`<rect x="${x.toFixed(1)}" y="${ly}" width="${lw.toFixed(1)}" height="${lh}" rx="16" fill="${t.surface2}"/>`);
       parts.push(c.text(x + lw / 2, ly + 36, name, { size: 20, weight: 800, fill: t.ink, anchor: "middle" }));
-      parts.push(c.text(x + lw / 2, ly + 64, "코어 전환 준비", { size: 14, weight: 700, fill: t.faint, anchor: "middle" }));
+      parts.push(c.text(x + lw / 2, ly + 64, "이관 리허설 차이 0건", { size: 14, weight: 700, fill: t.faint, anchor: "middle" }));
     });
     ly += lh;
   }
