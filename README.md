@@ -5,7 +5,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-mobile-dark.gif">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-mobile-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-dark.gif">
-  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-light.gif" width="100%" alt="한대현, 풀스택 개발자, 아이엔지스토리. 고객 현장의 요구를 화면부터 API까지 만들어 운영하는 풀스택 개발자입니다. 20주 동안 하루하루 쌓인 커밋 3D 스카이라인(가장 많은 날 11월 18일 352건), 회사 커밋 8,145건, 커밋한 날 101일, 업종별 서비스 11종, 배포 시간 16.0분에서 9.4분(41% 단축), 작업 카드 1,644장, 공통 코어 11주 동안 250번 배포. 채용과 협업 문의 choco5958@naver.com">
+  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-light.gif" width="100%" alt="한대현, 풀스택 개발자, 아이엔지스토리. AI 코딩 에이전트를 팀처럼 지휘해 서비스를 만들고 운영하는 풀스택 개발자입니다. 20주 동안 하루하루 쌓인 커밋 3D 스카이라인(가장 많은 날 11월 18일 352건), 회사 커밋 8,145건, 커밋한 날 101일, 업종별 서비스 11종, 배포 시간 16.0분에서 9.4분(41% 단축), 작업 카드 1,644장, 공통 코어 11주 동안 250번 배포. 채용과 협업 문의 choco5958@naver.com">
 </picture>
 
 <p align="center"><b>채⁠용⁠과 협⁠업 문⁠의</b> <a href="mailto:choco5958@naver.com">choco5958@naver.com</a></p>
@@ -19,7 +19,7 @@
   <a href="#기술-스택"><img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/badges/nav-stack.svg" height="40" alt="기술 스택"></a>
 </p>
 
-> **Full-stack developer, 5+ years.** I build multi-tenant SaaS for physical stores: one shared core and eleven industry services. I visit stores, hear what staff need, and ship the change to production, often the next day. I also built an internal LLM assistant that answers staff questions through 58 read-only tools, with personal data masked before it reaches the model.
+> **Full-stack developer, 5+ years, who works by directing AI coding agents.** I run several Claude Code and Codex sessions at once, and I built [Switchboard](https://github.com/choco5958/switchboard), an open-source desktop app for directing many agent sessions from one screen. With agents I have shipped 8,145 commits and 1,644 work cards since August 2026 on a shared SaaS core and eleven industry services for physical stores, kept safe by per-session worktrees, a shell guard and a human release decision.
 
 ## 30초 요약
 
@@ -27,7 +27,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-summary-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-summary-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-summary-dark.svg">
-  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-summary-light.svg" width="100%" alt="지금. 매장에 직접 가서 요구를 듣고, 화면부터 API까지 만들어 다음 날 운영에 반영합니다. 바탕은 매장용 SaaS의 공통 코어와 업종별 서비스 11종입니다. / AI. 직원이 묻는 말에 읽기 전용 도구 58개로 답하는 사내 AI 도우미와, 매장 데이터를 먼저 확인하고 답하는 상담 자동응대를 만들었습니다. / 방식. 통과 조건을 먼저 정합니다. 구현은 Claude Code와 나눠 하고, 배포 여부는 제가 정합니다. / 이전. React, Vue, PHP 서비스를 개발했습니다. API 응답 1.1s → 0.38s, Lighthouse 68 → 92.">
+  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-summary-light.svg" width="100%" alt="지금. Claude Code, Codex 같은 AI 코딩 에이전트를 여러 세션 동시에 지휘해 일합니다. 2026년 8월부터 에이전트와 함께 회사 커밋 8,145건, 작업 카드 1,644장을 처리했습니다. / 도구. 에이전트 세션 여러 개를 한 화면에서 지휘하는 데스크톱 앱 Switchboard를 만들어 공개했습니다. 6주 동안 41번 릴리스. / 안전장치. 세션마다 작업 폴더를 나누고, 위험한 명령은 실행 전에 막고, 통과 조건을 먼저 정합니다. 배포 여부는 제가 정합니다. / 제품 속 AI. 직원이 묻는 말에 읽기 전용 도구 58개로 답하는 사내 AI 도우미와, 데이터를 확인한 뒤 답하는 상담 자동응대를 만들었습니다.">
 </picture>
 
 ## 지금 하는 일
@@ -63,7 +63,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-how-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-how-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-how-dark.svg">
-  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-how-light.svg" width="100%" alt="작업 카드 → 계약 → 구현 → 검증 → 배포 → 운영 확인 / 1,644장. 작업 카드: 기능 972, 버그 166, 운영 220, 결정 286 / &quot;코드 완료&quot;와 &quot;매장에서 동작&quot;을 나눠 적습니다. 실매장 적용이 남았으면 완료로 쓰지 않습니다. / 새 기능은 스위치를 끈 채 배포합니다. 운영 반영은 한 번에 하나씩 합니다. 되돌리기 어려운 변경은 결정 기록을 남기고 사람이 승인합니다. / 버전이 어긋나면 배포가 멈춥니다. DB와 코드, 패키지 버전이 맞지 않으면 자동으로 거절합니다. / AI 작업 규칙은 한 곳에서 고칩니다. 바뀐 규칙은 모든 저장소에 한 번에 반영합니다.">
+  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-how-light.svg" width="100%" alt="작업 카드 → 계약 → 구현 → 검증 → 배포 → 운영 확인 / 1,644장. 작업 카드: 기능 972, 버그 166, 운영 220, 결정 286 / 에이전트 세션을 동시에 여러 개 돌립니다. 최근 33일 동안 Claude Code 세션 250개, 하루 평균 7.6개, 가장 많은 날 26개. 질문은 Switchboard 대기열에 모아 키 하나로 답합니다. / 세션마다 작업 폴더를 나눕니다. 브랜치와 폴더를 따로 쓰고, 자기 파일만 커밋합니다. 남의 변경은 되돌리지 않습니다. / 위험한 명령은 실행 전에 막습니다. Claude Code와 Codex의 셸 명령을 검사하는 가드를 만들어 회사 공용 설정으로 배포했습니다. / AI 작업 규칙은 한 곳에서 고칩니다. 바뀐 규칙은 모든 저장소에 한 번에 반영합니다. 매일 아침 보안 점검과 퇴근보고도 에이전트가 씁니다.">
 </picture>
 
 ## 경력
@@ -90,10 +90,10 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-products-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-products-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-products-dark.svg">
-  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-products-light.svg" width="100%" alt="루픽 LOOPIC. SNS 채널별로 소재 찾기부터 제작, 게시, 성과까지 잇는 수익화 자동화.. Next.js 16, Drizzle, PostgreSQL. 개발 중 / DDakDeal. ddakdeal.com. 전문가 매칭 플랫폼. 결제 웹훅을 한 번만 처리되게 묶고, 웹과 앱을 한 코드로 만들었습니다.. Next.js, Supabase, Capacitor. 운영 중 / FastBizKit. fastbizkit.com. 100가지가 넘는 업무 도구 모음. 파일을 서버에 올리지 않고 브라우저에서 처리합니다.. Next.js, FFmpeg.wasm, pdf-lib, Cloudflare. 운영 중 / image-crop-app. 이미지 자르기와 보정을 하는 모바일 앱.. Expo, React Native. 개발 중">
+  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-products-light.svg" width="100%" alt="Switchboard. github.com/choco5958/switchboard. Claude Code, Codex, Gemini CLI 세션 여러 개를 한 화면에서 지휘하는 데스크톱 앱. 세션은 질문을 대기열에 올리고 계속 일하고, 사람은 키 하나로 답합니다. 6주 동안 커밋 332건, 릴리스 41번.. TypeScript, React, Tauri(Rust), node-pty, xterm.js. 공개 배포 / 젤리페어 Jellyfair. 덕질, 창작, 예술을 아우르는 취미 플랫폼. 중고 거래, 경매, 뽑기, 라이브, 의뢰와 정산 원장까지 2주 동안 커밋 279건으로 만들었습니다.. Next.js, Drizzle, PostgreSQL, AWS. 출시 준비 / 루픽 LOOPIC. 인기 소재와 포화도 조사부터 기획, 제작, 게시, 반응 확인까지 잇는 SNS 수익화 자동화. 조사 도구 20여 개, Claude API로 초안 제작.. Next.js 16, Drizzle, PostgreSQL, Claude API. 개발 중 / DDakDeal. 전문가 매칭 플랫폼. 결제 웹훅을 한 번만 처리되게 묶고, 웹과 앱을 한 코드로 만들어 운영했습니다.. Next.js, Supabase, Capacitor. 운영 종료 / FastBizKit. 100가지가 넘는 업무 도구 모음. 파일을 서버에 올리지 않고 브라우저에서 처리했습니다.. Next.js, FFmpeg.wasm, pdf-lib, Cloudflare. 운영 종료 / image-crop-app. 이미지 자르기와 보정을 하는 모바일 앱.. Expo, React Native. 개발 중">
 </picture>
 
-<p align="center"><sub><a href="https://ddakdeal.com">DDakDeal</a>, <a href="https://fastbizkit.com">FastBizKit</a>, <a href="https://github.com/choco5958/image-crop-app">image-crop-app</a></sub></p>
+<p align="center"><sub><a href="https://github.com/choco5958/switchboard">Switchboard</a>, <a href="https://github.com/choco5958/image-crop-app">image-crop-app</a></sub></p>
 
 ## 기술 스택
 
@@ -127,6 +127,6 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-contact-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-contact-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-contact-dark.svg">
-  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-contact-light.svg" width="100%" alt="채용과 협업 문의. choco5958@naver.com. 풀스택, 프론트엔드, 백엔드 포지션과 협업 제안을 기다립니다.">
+  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-contact-light.svg" width="100%" alt="채용과 협업 문의. choco5958@naver.com. AI 에이전트를 잘 쓰는 팀, 풀스택과 프론트엔드, 백엔드 포지션과 협업 제안을 기다립니다.">
 </picture>
 </a>

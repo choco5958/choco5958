@@ -77,6 +77,9 @@ function richLine(c, x, y, line, size, color, strong) {
 }
 
 // 타일 내용 높이와 그리기를 한곳에서: draw=false 면 높이만 잰다
+// 개인 제품 상태 표시. live와 public만 강조색을 쓴다.
+export const STATUS_LABEL = { live: "운영 중", public: "공개 배포", prep: "출시 준비", dev: "개발 중", ended: "운영 종료" };
+
 function tileContent(c, tile, box, S, ink, draw) {
   const parts = [];
   const { x, w } = box;
@@ -84,8 +87,8 @@ function tileContent(c, tile, box, S, ink, draw) {
   const inner = w - S.pad * 2;
   const lh = (size) => Math.round(size * 1.5);
   if (tile.status) {
-    const live = tile.status === "live";
-    const label = live ? "운영 중" : "개발 중";
+    const live = tile.status === "live" || tile.status === "public";
+    const label = STATUS_LABEL[tile.status] || "개발 중";
     const pw = measure(label, S.pill, 700) + 44, ph = S.pill * 2;
     if (draw) {
       parts.push(`<rect x="${x + w - S.pad - pw}" y="${y - 2}" width="${pw}" height="${ph}" rx="${ph / 2}" fill="${live ? ink.accent : ink.chip}"/>`);

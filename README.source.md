@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-mobile-dark.gif">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-mobile-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-dark.gif">
-  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-light.gif" width="100%" alt="한대현, 풀스택 개발자, 아이엔지스토리. 고객 현장의 요구를 화면부터 API까지 만들어 운영하는 풀스택 개발자입니다. 20주 동안 하루하루 쌓인 커밋 3D 스카이라인(가장 많은 날 11월 18일 352건), 회사 커밋 8,145건, 커밋한 날 101일, 업종별 서비스 11종, 배포 시간 16.0분에서 9.4분(41% 단축), 작업 카드 1,644장, 공통 코어 11주 동안 250번 배포. 채용과 협업 문의 choco5958@naver.com">
+  <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/hero-intro-light.gif" width="100%" alt="한대현, 풀스택 개발자, 아이엔지스토리. AI 코딩 에이전트를 팀처럼 지휘해 서비스를 만들고 운영하는 풀스택 개발자입니다. 20주 동안 하루하루 쌓인 커밋 3D 스카이라인(가장 많은 날 11월 18일 352건), 회사 커밋 8,145건, 커밋한 날 101일, 업종별 서비스 11종, 배포 시간 16.0분에서 9.4분(41% 단축), 작업 카드 1,644장, 공통 코어 11주 동안 250번 배포. 채용과 협업 문의 choco5958@naver.com">
 </picture>
 
 <p align="center"><b>채용과 협업 문의</b> <a href="mailto:choco5958@naver.com">choco5958@naver.com</a></p>
@@ -18,7 +18,7 @@
   <a href="#기술-스택"><img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/badges/nav-stack.svg" height="40" alt="기술 스택"></a>
 </p>
 
-> **Full-stack developer, 5+ years.** I build multi-tenant SaaS for physical stores: one shared core and eleven industry services. I visit stores, hear what staff need, and ship the change to production, often the next day. I also built an internal LLM assistant that answers staff questions through 58 read-only tools, with personal data masked before it reaches the model.
+> **Full-stack developer, 5+ years, who works by directing AI coding agents.** I run several Claude Code and Codex sessions at once, and I built [Switchboard](https://github.com/choco5958/switchboard), an open-source desktop app for directing many agent sessions from one screen. With agents I have shipped 8,145 commits and 1,644 work cards since August 2026 on a shared SaaS core and eleven industry services for physical stores, kept safe by per-session worktrees, a shell guard and a human release decision.
 
 ## 30초 요약
 
@@ -92,7 +92,7 @@
   <img src="https://raw.githubusercontent.com/choco5958/choco5958/main/assets/sections/sec-products-light.svg" width="100%" alt="{{alt:products}}">
 </picture>
 
-<p align="center"><sub><a href="https://ddakdeal.com">DDakDeal</a>, <a href="https://fastbizkit.com">FastBizKit</a>, <a href="https://github.com/choco5958/image-crop-app">image-crop-app</a></sub></p>
+<p align="center"><sub><a href="https://github.com/choco5958/switchboard">Switchboard</a>, <a href="https://github.com/choco5958/image-crop-app">image-crop-app</a></sub></p>
 
 ## 기술 스택
 

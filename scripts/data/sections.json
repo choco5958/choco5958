@@ -1,12 +1,12 @@
 {
   "summary": [
     [
-      { "title": "지금", "text": "매장에 직접 가서 요구를 듣고, 화면부터 API까지 만들어 **다음 날 운영에 반영**합니다. 바탕은 매장용 SaaS의 **공통 코어**와 **업종별 서비스 11종**입니다." },
-      { "title": "AI", "text": "직원이 묻는 말에 **읽기 전용 도구 58개**로 답하는 사내 AI 도우미와, 매장 데이터를 먼저 확인하고 답하는 상담 자동응대를 만들었습니다." }
+      { "title": "지금", "text": "Claude Code, Codex 같은 AI 코딩 에이전트를 **여러 세션 동시에** 지휘해 일합니다. 2026년 8월부터 에이전트와 함께 회사 커밋 **8,145건**, 작업 카드 **1,644장**을 처리했습니다." },
+      { "title": "도구", "text": "에이전트 세션 여러 개를 한 화면에서 지휘하는 데스크톱 앱 **Switchboard**를 만들어 공개했습니다. 6주 동안 **41번 릴리스**." }
     ],
     [
-      { "title": "방식", "text": "통과 조건을 먼저 정합니다. 구현은 Claude Code와 나눠 하고, 배포 여부는 제가 정합니다." },
-      { "title": "이전", "text": "React, Vue, PHP 서비스를 개발했습니다. API 응답 **1.1s → 0.38s**, Lighthouse **68 → 92**." }
+      { "title": "안전장치", "text": "세션마다 작업 폴더를 나누고, 위험한 명령은 **실행 전에 막고**, 통과 조건을 먼저 정합니다. 배포 여부는 제가 정합니다." },
+      { "title": "제품 속 AI", "text": "직원이 묻는 말에 **읽기 전용 도구 58개**로 답하는 사내 AI 도우미와, 데이터를 확인한 뒤 답하는 상담 자동응대를 만들었습니다." }
     ]
   ],
   "now": [
@@ -79,7 +79,7 @@
     "steps": [
       ["작업 카드", "기능, 버그, 운영"],
       ["계약", "통과 조건 먼저"],
-      ["구현", "AI 에이전트와 나눠서"],
+      ["구현", "에이전트 여러 세션"],
       ["검증", "시험과 교차 검토"],
       ["배포", "스위치 끈 채로"],
       ["운영 확인", "카드에 결과 기록"]
@@ -87,12 +87,12 @@
     "rows": [
       [
         { "fill": "field", "big": "{cards}", "unit": "장", "label": "작업 카드: 기능 {feat}, 버그 {bug}, 운영 {ops}, 결정 {adr}" },
-        { "title": "\"코드 완료\"와 \"매장에서 동작\"을 나눠 적습니다", "text": "실매장 적용이 남았으면 완료로 쓰지 않습니다." }
+        { "title": "에이전트 세션을 동시에 여러 개 돌립니다", "text": "최근 33일 동안 Claude Code 세션 **250개**, 하루 평균 7.6개, 가장 많은 날 26개. 질문은 Switchboard 대기열에 모아 키 하나로 답합니다." }
       ],
       [
-        { "title": "새 기능은 스위치를 끈 채 배포합니다", "text": "운영 반영은 한 번에 하나씩 합니다. 되돌리기 어려운 변경은 결정 기록을 남기고 사람이 승인합니다." },
-        { "title": "버전이 어긋나면 배포가 멈춥니다", "text": "DB와 코드, 패키지 버전이 맞지 않으면 자동으로 거절합니다." },
-        { "title": "AI 작업 규칙은 한 곳에서 고칩니다", "text": "바뀐 규칙은 모든 저장소에 한 번에 반영합니다." }
+        { "title": "세션마다 작업 폴더를 나눕니다", "text": "브랜치와 폴더를 따로 쓰고, 자기 파일만 커밋합니다. 남의 변경은 되돌리지 않습니다." },
+        { "title": "위험한 명령은 실행 전에 막습니다", "text": "Claude Code와 Codex의 셸 명령을 검사하는 가드를 만들어 회사 공용 설정으로 배포했습니다." },
+        { "title": "AI 작업 규칙은 한 곳에서 고칩니다", "text": "바뀐 규칙은 모든 저장소에 한 번에 반영합니다. 매일 아침 보안 점검과 퇴근보고도 에이전트가 씁니다." }
       ]
     ]
   },
@@ -123,11 +123,15 @@
   ],
   "products": [
     [
-      { "title": "루픽 LOOPIC", "status": "dev", "text": "SNS 채널별로 소재 찾기부터 제작, 게시, 성과까지 잇는 수익화 자동화.", "foot": "Next.js 16, Drizzle, PostgreSQL" },
-      { "title": "DDakDeal", "status": "live", "meta": "ddakdeal.com", "text": "전문가 매칭 플랫폼. 결제 웹훅을 한 번만 처리되게 묶고, 웹과 앱을 한 코드로 만들었습니다.", "foot": "Next.js, Supabase, Capacitor" }
+      { "title": "Switchboard", "status": "public", "meta": "github.com/choco5958/switchboard", "text": "Claude Code, Codex, Gemini CLI 세션 여러 개를 **한 화면에서 지휘**하는 데스크톱 앱. 세션은 질문을 대기열에 올리고 계속 일하고, 사람은 키 하나로 답합니다. 6주 동안 커밋 332건, **릴리스 41번**.", "foot": "TypeScript, React, Tauri(Rust), node-pty, xterm.js" },
+      { "title": "젤리페어 Jellyfair", "status": "prep", "text": "덕질, 창작, 예술을 아우르는 취미 플랫폼. 중고 거래, 경매, 뽑기, 라이브, 의뢰와 정산 원장까지 **2주 동안 커밋 279건**으로 만들었습니다.", "foot": "Next.js, Drizzle, PostgreSQL, AWS" }
     ],
     [
-      { "title": "FastBizKit", "status": "live", "meta": "fastbizkit.com", "text": "100가지가 넘는 업무 도구 모음. 파일을 서버에 올리지 않고 브라우저에서 처리합니다.", "foot": "Next.js, FFmpeg.wasm, pdf-lib, Cloudflare" },
+      { "title": "루픽 LOOPIC", "status": "dev", "text": "인기 소재와 포화도 조사부터 기획, 제작, 게시, 반응 확인까지 잇는 SNS 수익화 자동화. 조사 도구 20여 개, Claude API로 초안 제작.", "foot": "Next.js 16, Drizzle, PostgreSQL, Claude API" },
+      { "title": "DDakDeal", "status": "ended", "text": "전문가 매칭 플랫폼. 결제 웹훅을 한 번만 처리되게 묶고, 웹과 앱을 한 코드로 만들어 운영했습니다.", "foot": "Next.js, Supabase, Capacitor" }
+    ],
+    [
+      { "title": "FastBizKit", "status": "ended", "text": "100가지가 넘는 업무 도구 모음. 파일을 서버에 올리지 않고 브라우저에서 처리했습니다.", "foot": "Next.js, FFmpeg.wasm, pdf-lib, Cloudflare" },
       { "title": "image-crop-app", "status": "dev", "text": "이미지 자르기와 보정을 하는 모바일 앱.", "foot": "Expo, React Native" }
     ]
   ],
@@ -143,5 +147,6 @@
       { "title": "원주 다이내믹 댄싱카니발", "meta": "러시아어 통역 봉사, 2019.09" }
     ]
   ],
-  "contact": { "title": "채용과 협업 문의", "text": "풀스택, 프론트엔드, 백엔드 포지션과 협업 제안을 기다립니다.", "mail": "choco5958@naver.com" }
+  "contact": { "title": "채용과 협업 문의", "text": "AI 에이전트를 잘 쓰는 팀, 풀스택과 프론트엔드, 백엔드 포지션과 협업 제안을 기다립니다.", "mail": "choco5958@naver.com" }
 }
+

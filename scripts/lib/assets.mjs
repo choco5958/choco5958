@@ -330,7 +330,7 @@ export async function badges(t, profile) {
 // { "sec-now": svg, "sec-now-mobile": svg, … } 를 테마마다 돌려준다.
 export async function sections(t, profile, company, themeName) {
   const { readFileSync } = await import("node:fs");
-  const { renderBoard, plain } = await import("./board.mjs");
+  const { renderBoard, plain, STATUS_LABEL } = await import("./board.mjs");
   const raw = readFileSync(new URL("../data/sections.json", import.meta.url), "utf8");
   const total = Object.values(company.areas).reduce((a, b) => a + b, 0);
   const n = {
@@ -341,7 +341,7 @@ export async function sections(t, profile, company, themeName) {
   for (const row of data.now) for (const tile of row) if (tile.share) tile.share = { commits: fmt(company.areas[tile.share]), pct: Math.round((company.areas[tile.share] / total) * 100) };
   // 대체 텍스트: 타일의 글을 그대로 이어 붙인다(화면 낭독기·검색용)
   const alt = (rows) => rows.flatMap((r) => (Array.isArray(r) ? r : [{ title: r.steps.map((s) => s[0]).join(" → ") }])).map((tile) =>
-    [tile.title, tile.meta, tile.big && `${tile.big}${tile.unit || ""}`, tile.label, tile.text, ...(tile.bullets || []), ...(tile.stats || []).map((s) => s.join(" ")), tile.foot, tile.status && (tile.status === "live" ? "운영 중" : "개발 중")]
+    [tile.title, tile.meta, tile.big && `${tile.big}${tile.unit || ""}`, tile.label, tile.text, ...(tile.bullets || []), ...(tile.stats || []).map((s) => s.join(" ")), tile.foot, tile.status && (STATUS_LABEL[tile.status] || "개발 중")]
       .filter(Boolean).map((s) => plain(String(s))).join(". ")).join(" / ");
   const c = data.contact;
   const sets = {
